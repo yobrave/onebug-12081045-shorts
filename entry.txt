@@ -1,0 +1,1 @@
+AI Shorts formula: Hook 0-2s—face close-up, line "You're doing X wrong", on-screen "wait for #3" loop. Captions: word-by-word, bold center, numbers yellow. Re-hook every 8s; payoff loop at 55s. Chain: Claude script, ElevenLabs voice, CapCut captions, 9:16.
